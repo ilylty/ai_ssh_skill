@@ -1,0 +1,6 @@
+.ruff_cache/
+scripts/ai_ssh_audit.log
+__pycache__/
+**/__pycache__/
+job_refs.json
+**/job_refs.json
